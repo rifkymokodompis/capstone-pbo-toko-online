@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "product_id": "P001",
+      "name": "Laptop 14 inci",
+      "price": 8500000.0,
+      "stock": 5
+    },
+    {
+      "product_id": "P002",
+      "name": "Mouse Wireless",
+      "price": 150000.0,
+      "stock": 20
+    },
+    {
+      "product_id": "P003",
+      "name": "Keyboard Mekanik",
+      "price": 650000.0,
+      "stock": 10
+    },
+    {
+      "product_id": "P004",
+      "name": "Headset Gaming (Diskon 20%)",
+      "price": 320000.0,
+      "stock": 8
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "C001",
+      "name": "Andi Wijaya",
+      "email": "andi@mail.com"
+    },
+    {
+      "customer_id": "C002",
+      "name": "Sinta Rahma",
+      "email": "sinta@mail.com"
+    }
+  ],
+  "orders": []
+}
