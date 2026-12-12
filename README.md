@@ -54,4 +54,4 @@ capstone_project/
 
 ## Demo Video
 
-- Link video demo: (tempel link YouTube / Google Drive di sini)
+- https://youtu.be/DM57DHZlplc?si=ovTSpNcNoDm0LhPo
