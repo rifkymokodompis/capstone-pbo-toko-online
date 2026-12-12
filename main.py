@@ -24,7 +24,7 @@ MENU = """
 2. Tambah produk
 3. Tambah produk diskon
 4. Lihat pelanggan
-5. Daftarkan pelanggan4
+5. Daftarkan pelanggan
 6. Checkout pesanan
 7. Riwayat pesanan
 8. Demo penanganan eksepsi
